@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5F4F0"/>
+      <stop offset="100%" stop-color="#EAECEB"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1C1B19"/>
+      <stop offset="100%" stop-color="#2F4F4F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#bg)" stroke="#E4E0D8" stroke-width="2"/>
+
+  <!-- Mark -->
+  <rect x="48" y="44" width="64" height="64" rx="14" fill="url(#accent)"/>
+  <text x="80" y="86" text-anchor="middle" font-family="Georgia, Cambria, serif" font-size="30" font-weight="700" fill="#FFFFFF">H</text>
+
+  <text x="132" y="74" font-family="Georgia, Cambria, serif" font-size="38" font-weight="700" fill="#1C1B19">Lalam Harsha Sri Vardhan</text>
+  <text x="132" y="104" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#5C5953">hiak-harsha.github.io · Auto-Synced Engineering Portfolio · Open-Source · 6 ATS Resumes</text>
+
+  <!-- Card 1 -->
+  <g transform="translate(48, 144)">
+    <rect width="255" height="128" rx="12" fill="#FFFFFF" stroke="#E4E0D8"/>
+    <text x="20" y="34" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#2F4F4F">AUTO-SYNCED</text>
+    <text x="20" y="64" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#1C1B19">Every 6h</text>
+    <text x="20" y="90" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#5C5953">GitHub repos, live URLs,</text>
+    <text x="20" y="108" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#5C5953">OSS PRs &amp; contributions</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(328, 144)">
+    <rect width="255" height="128" rx="12" fill="#FFFFFF" stroke="#E4E0D8"/>
+    <text x="20" y="34" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#2F4F4F">FLAGSHIPS</text>
+    <text x="20" y="64" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#1C1B19">Interactive</text>
+    <text x="20" y="90" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#5C5953">Quant-Alpha-Engine &amp;</text>
+    <text x="20" y="108" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#5C5953">dynamic-dual-model</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(608, 144)">
+    <rect width="255" height="128" rx="12" fill="#FFFFFF" stroke="#E4E0D8"/>
+    <text x="20" y="34" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#15803D">PROBLEM SOLVING</text>
+    <text x="20" y="64" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#1C1B19">LeetCode</text>
+    <text x="20" y="90" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#5C5953">Live Easy / Medium / Hard</text>
+    <text x="20" y="108" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#5C5953">donut ring &amp; streak</text>
+  </g>
+
+  <!-- Card 4 -->
+  <g transform="translate(888, 144)">
+    <rect width="264" height="128" rx="12" fill="#FFFFFF" stroke="#E4E0D8"/>
+    <text x="20" y="34" font-family="Inter, system-ui, sans-serif" font-size="12" font-weight="700" fill="#2F4F4F">RESUMES</text>
+    <text x="20" y="64" font-family="Georgia, serif" font-size="26" font-weight="700" fill="#1C1B19">6 ATS PDFs</text>
+    <text x="20" y="90" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#5C5953">Auto-rebuilt &amp; audited</text>
+    <text x="20" y="108" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#5C5953">at 100/100 parse order</text>
+  </g>
+</svg>
