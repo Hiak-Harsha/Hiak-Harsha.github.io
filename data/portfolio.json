@@ -1,0 +1,771 @@
+{
+  "updated_at": "2026-12-20T17:16:08Z",
+  "profile": {
+    "name": "Lalam Harsha Sri Vardhan",
+    "handle": "Hiak-Harsha",
+    "headline": "Building AI systems, quantitative engines, developer tools & full-stack software.",
+    "bio": "Pre-final-year B.Tech Computer Science & Engineering student at GITAM University (CGPA 8.58/10, 2028) shipping agentic runtimes, research pipelines, and open-source fixes across scientific Python.",
+    "location": "Visakhapatnam, India",
+    "email": "harshasrivardhan.lalam@gmail.com",
+    "github": "https://github.com/Hiak-Harsha",
+    "linkedin": "https://www.linkedin.com/in/harsha-sri-vardhan-lalam-9705a52a0",
+    "contributions_1y": 994,
+    "total_stars": 10
+  },
+  "flagships": [
+    "Quant-Alpha-Engine",
+    "dynamic-dual-model"
+  ],
+  "archive": [
+    "ChainSentinal",
+    "BharatSR"
+  ],
+  "hackathons": [
+    {
+      "title": "Smart India Hackathon (SIH 2026)",
+      "role": "Cleared GITAM Internal Selection",
+      "description": "Engineered end-to-end ML, forensics, and satellite imaging prototypes for NTRO and national problem statements.",
+      "meta": "GITAM University · Team Engineering",
+      "url": ""
+    },
+    {
+      "title": "ANITS Hackathon",
+      "role": "Participant / Builder",
+      "description": "Competitive rapid-prototyping hackathon sprint building under strict time constraints.",
+      "meta": "ANITS · Visakhapatnam",
+      "url": ""
+    },
+    {
+      "title": "SIH Problem Statement 25022 (RAIL_OPT)",
+      "role": "Live Prototype",
+      "description": "Real-time railway traffic optimization & Operations Control Center built with OR-Tools and Three.js.",
+      "meta": "Smart India Hackathon",
+      "url": "https://rail-opt-rho.vercel.app"
+    }
+  ],
+  "education": {
+    "degree": "B.Tech in Computer Science & Engineering",
+    "institution": "GITAM Deemed to be University, Visakhapatnam",
+    "period": "Expected 2028",
+    "grade": "CGPA 8.58 / 10 (No Backlogs)"
+  },
+  "leetcode": {
+    "username": "HIAK_HARSHA",
+    "url": "https://leetcode.com/u/HIAK_HARSHA/",
+    "total": 133,
+    "easy": 75,
+    "medium": 46,
+    "hard": 12,
+    "ranking": 1360709,
+    "streak": 6,
+    "activeDays": 29,
+    "live": true
+  },
+  "languages": [
+    {
+      "name": "Python",
+      "repos": 21
+    },
+    {
+      "name": "TypeScript",
+      "repos": 5
+    },
+    {
+      "name": "JavaScript",
+      "repos": 1
+    },
+    {
+      "name": "Kotlin",
+      "repos": 1
+    },
+    {
+      "name": "PowerShell",
+      "repos": 1
+    }
+  ],
+  "external_prs": [
+    {
+      "repo": "MDAnalysis/mdanalysis",
+      "number": 5619,
+      "title": "FIX: include filename in FHI-AIMS non-conforming line errors",
+      "url": "https://github.com/MDAnalysis/mdanalysis/pull/5619",
+      "status": "open",
+      "updated_at": "2026-12-18T20:27:59Z"
+    },
+    {
+      "repo": "chsrajavarma8/screenlink",
+      "number": 11,
+      "title": "Fix reverse-proxy/tunnel loopback trust bypass",
+      "url": "https://github.com/chsrajavarma8/screenlink/pull/11",
+      "status": "merged",
+      "updated_at": "2026-12-15T06:59:00Z"
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 31704,
+      "title": "geometry: respect radius sign in RegularPolygon.vertices",
+      "url": "https://github.com/sympy/sympy/pull/31704",
+      "status": "merged",
+      "updated_at": "2026-12-14T22:42:45Z"
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 31314,
+      "title": "fix(functions): prevent TypeError during atan2 evaluation with NaN or complex infinity",
+      "url": "https://github.com/sympy/sympy/pull/31314",
+      "status": "open",
+      "updated_at": "2026-12-14T22:40:24Z"
+    },
+    {
+      "repo": "sympy/sympy",
+      "number": 31302,
+      "title": "fix(stats): fix MarginalDistribution.pdf on JointDistribution and add tests",
+      "url": "https://github.com/sympy/sympy/pull/31302",
+      "status": "open",
+      "updated_at": "2026-12-14T22:40:19Z"
+    },
+    {
+      "repo": "sunpy/sunpy",
+      "number": 8926,
+      "title": "Move solar_angular_radius to coordinates utils and deprecate in maputils",
+      "url": "https://github.com/sunpy/sunpy/pull/8926",
+      "status": "open",
+      "updated_at": "2026-12-10T17:02:53Z"
+    },
+    {
+      "repo": "scikit-hep/vector",
+      "number": 767,
+      "title": "fix(typing): preserve concrete backend return types for to_Vector*D and to_*D (#642)",
+      "url": "https://github.com/scikit-hep/vector/pull/767",
+      "status": "open",
+      "updated_at": "2026-12-10T14:13:01Z"
+    },
+    {
+      "repo": "scikit-hep/vector",
+      "number": 766,
+      "title": "fix(numba): add TypingError fallback guards for unassigned variables in overloader methods (#512)",
+      "url": "https://github.com/scikit-hep/vector/pull/766",
+      "status": "open",
+      "updated_at": "2026-12-10T14:12:59Z"
+    }
+  ],
+  "repos": [
+    {
+      "name": "Career-Graph",
+      "description": "Evidence-backed career identity, skill graph, and resume intelligence platform (FastAPI, Next.js)",
+      "url": "https://github.com/Hiak-Harsha/Career-Graph",
+      "homepage": "",
+      "language": "TypeScript",
+      "topics": [
+        "career-platform",
+        "fastapi",
+        "nextjs",
+        "python",
+        "resume-builder",
+        "typescript"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-20T17:05:27Z",
+      "license": "MIT",
+      "size": 1210
+    },
+    {
+      "name": "Quant-Alpha-Engine",
+      "description": "Multi-horizon quantitative market analysis, purged walk-forward backtesting, and portfolio engine",
+      "url": "https://github.com/Hiak-Harsha/Quant-Alpha-Engine",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "backtesting",
+        "fastapi",
+        "machine-learning",
+        "python",
+        "quantitative-finance",
+        "react"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-20T16:43:01Z",
+      "license": "MIT",
+      "size": 3243
+    },
+    {
+      "name": "GeoCell-Engine",
+      "description": "GeoCell-Engine (MNGRE) — Consent-based mobile network geolocation engine with crowd-calibrated radio mapping, physics-informed ML residual correction, and conformal uncertainty",
+      "url": "https://github.com/Hiak-Harsha/GeoCell-Engine",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "android",
+        "conformal-prediction",
+        "fastapi",
+        "geolocation",
+        "kotlin",
+        "machine-learning",
+        "python",
+        "research"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-20T16:07:58Z",
+      "license": "MIT",
+      "size": 95
+    },
+    {
+      "name": "ProjectDock",
+      "description": "Unified developer workspace launcher and project orchestration dashboard",
+      "url": "https://github.com/Hiak-Harsha/ProjectDock",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "deployment",
+        "developer-tools",
+        "fastapi",
+        "lifecycle-management",
+        "nextjs",
+        "python",
+        "self-hosted",
+        "sqlalchemy",
+        "tauri",
+        "typescript"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-20T16:01:53Z",
+      "license": "MIT",
+      "size": 561
+    },
+    {
+      "name": "persona-ui",
+      "description": "Personal Design Intelligence, Preference Learning & Universal UI/UX Generation Infrastructure",
+      "url": "https://github.com/Hiak-Harsha/persona-ui",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "design-systems",
+        "fastapi",
+        "mcp",
+        "nextjs",
+        "ollama",
+        "ui-ux"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-20T16:01:18Z",
+      "license": "MIT",
+      "size": 1919
+    },
+    {
+      "name": "opensource-pulse",
+      "description": "Real-time open-source repository telemetry, contributor analytics, and release pulse tracker",
+      "url": "https://github.com/Hiak-Harsha/opensource-pulse",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "community-intelligence",
+        "fastapi",
+        "github",
+        "gsoc",
+        "ollama",
+        "open-source",
+        "python",
+        "react",
+        "typescript",
+        "webhooks"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-20T16:01:06Z",
+      "license": "MIT",
+      "size": 352
+    },
+    {
+      "name": "oss-maintainer-os",
+      "description": "Open-Source Repository Governance, Contribution Intelligence & Engineering Analytics Platform",
+      "url": "https://github.com/Hiak-Harsha/oss-maintainer-os",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "analytics",
+        "developer-tools",
+        "fastapi",
+        "github",
+        "maintainer-tools",
+        "open-source",
+        "python",
+        "react",
+        "repository-governance",
+        "typescript"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-20T14:45:48Z",
+      "license": "MIT",
+      "size": 645
+    },
+    {
+      "name": "dynamic-dual-model",
+      "description": "Dual-mode Brain/Muscle adaptive AI agent runtime with procedural memory and provider routing",
+      "url": "https://github.com/Hiak-Harsha/dynamic-dual-model",
+      "homepage": "https://pypi.org/project/dynamic-dual-model/",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "dual-process",
+        "llm",
+        "llm-routing",
+        "mcp",
+        "ollama",
+        "procedural-memory",
+        "python",
+        "routing",
+        "token-optimization"
+      ],
+      "stars": 1,
+      "forks": 2,
+      "pushed_at": "2026-12-20T12:53:50Z",
+      "license": "MIT",
+      "size": 2023
+    },
+    {
+      "name": "gsoc-navigator-os",
+      "description": "GSoC Navigator OS - An Intelligent Open-Source & GSoC Preparation Platform",
+      "url": "https://github.com/Hiak-Harsha/gsoc-navigator-os",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "docker",
+        "fastapi",
+        "gsoc",
+        "open-source",
+        "react",
+        "typescript"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-18T16:10:12Z",
+      "license": "MIT",
+      "size": 459
+    },
+    {
+      "name": "Formpulse-AI",
+      "description": "Evidence-based gym form coach, MediaPipe pose analyzer, and double-progression PWA",
+      "url": "https://github.com/Hiak-Harsha/Formpulse-AI",
+      "homepage": "",
+      "language": "TypeScript",
+      "topics": [
+        "fitness",
+        "mediapipe",
+        "pwa",
+        "react",
+        "typescript",
+        "vite"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-14T18:05:38Z",
+      "license": "MIT",
+      "size": 3559
+    },
+    {
+      "name": "Project-Graph",
+      "description": "Codebase dependency and production readiness audit platform across files, APIs, and databases",
+      "url": "https://github.com/Hiak-Harsha/Project-Graph",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "architecture",
+        "code-audit",
+        "fastapi",
+        "python",
+        "security",
+        "static-analysis"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-14T05:58:11Z",
+      "license": "MIT",
+      "size": 503
+    },
+    {
+      "name": "Workspace-Navigator",
+      "description": "Zero-dependency Python and vanilla JS desktop organizer, workspace dashboard, and duplicate auditor",
+      "url": "https://github.com/Hiak-Harsha/Workspace-Navigator",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "deduplication",
+        "desktop-organizer",
+        "local-ai",
+        "ollama",
+        "productivity",
+        "productivity-tool",
+        "python",
+        "react",
+        "windows",
+        "workspace-manager"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-14T05:57:54Z",
+      "license": "MIT",
+      "size": 998
+    },
+    {
+      "name": "ChainSentinal",
+      "description": "Air-gapped Bitcoin transaction forensics and taint-tracing platform (DuckDB, SHAP)",
+      "url": "https://github.com/Hiak-Harsha/ChainSentinal",
+      "homepage": "https://chain-sentinal-nine.vercel.app",
+      "language": "Python",
+      "topics": [
+        "bitcoin",
+        "cybersecurity",
+        "duckdb",
+        "forensics",
+        "python",
+        "shap"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-14T05:15:51Z",
+      "license": "MIT",
+      "size": 6625
+    },
+    {
+      "name": "Start---Up-Market-Research-Analysis",
+      "description": "MarketLens AI startup market research agent with 4-track Tavily search and React dashboard",
+      "url": "https://github.com/Hiak-Harsha/Start---Up-Market-Research-Analysis",
+      "homepage": "",
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "express",
+        "market-research",
+        "nodejs",
+        "react",
+        "tavily"
+      ],
+      "stars": 1,
+      "forks": 1,
+      "pushed_at": "2026-12-14T05:01:14Z",
+      "license": "MIT",
+      "size": 26630
+    },
+    {
+      "name": "RAIL_OPT",
+      "description": "Real-time railway traffic optimization and operations control center (OR-Tools, Three.js)",
+      "url": "https://github.com/Hiak-Harsha/RAIL_OPT",
+      "homepage": "https://rail-opt-rho.vercel.app",
+      "language": "TypeScript",
+      "topics": [
+        "operations-research",
+        "optimization",
+        "or-tools",
+        "python",
+        "railway",
+        "threejs"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-13T10:30:16Z",
+      "license": "MIT",
+      "size": 4369
+    },
+    {
+      "name": "Cli-Setup",
+      "description": "Personal configuration, safety gate hooks, and Windows Terminal keybindings for Antigravity CLI",
+      "url": "https://github.com/Hiak-Harsha/Cli-Setup",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "cli",
+        "developer-tools",
+        "hooks",
+        "powershell",
+        "python",
+        "windows-terminal"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-13T10:30:14Z",
+      "license": "MIT",
+      "size": 5
+    },
+    {
+      "name": "custom-avatar-studio",
+      "description": "🎨 Custom OpenCode & Claude Code Style Pixel Logo, Moving Mascot Companion & Desktop/Terminal Engine",
+      "url": "https://github.com/Hiak-Harsha/custom-avatar-studio",
+      "homepage": "",
+      "language": "HTML",
+      "topics": [
+        "desktop-customization",
+        "pixel-art",
+        "powershell",
+        "python",
+        "terminal",
+        "windows"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-13T10:30:12Z",
+      "license": "MIT",
+      "size": 20190
+    },
+    {
+      "name": "gitam-portal-assistant",
+      "description": "Terminal CLI controller, popup-killer, and customizer for GITAM GStudent Portal",
+      "url": "https://github.com/Hiak-Harsha/gitam-portal-assistant",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "automation",
+        "browser-extension",
+        "cli",
+        "gitam",
+        "playwright",
+        "python"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-13T10:30:08Z",
+      "license": "MIT",
+      "size": 30
+    },
+    {
+      "name": "SessionVault",
+      "description": "Full-laptop workspace & application preservation system with crash guard and zero-click startup recovery for Windows",
+      "url": "https://github.com/Hiak-Harsha/SessionVault",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "backup",
+        "powershell",
+        "productivity",
+        "python",
+        "session-management",
+        "windows"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-13T10:30:06Z",
+      "license": "MIT",
+      "size": 17
+    },
+    {
+      "name": "win-touchpad-fix",
+      "description": "Universal Windows I2C HID Touchpad & Code 10 Fix for Lenovo, Dell, HP, Asus, and Acer laptops",
+      "url": "https://github.com/Hiak-Harsha/win-touchpad-fix",
+      "homepage": "",
+      "language": "PowerShell",
+      "topics": [
+        "automation",
+        "hardware-fix",
+        "i2c-hid",
+        "powershell",
+        "touchpad",
+        "windows"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-13T10:30:04Z",
+      "license": "MIT",
+      "size": 24
+    },
+    {
+      "name": "omnipolish",
+      "description": "Universal AI text polisher, autocorrector, and highlighter across desktop and browser",
+      "url": "https://github.com/Hiak-Harsha/omnipolish",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "chrome-extension",
+        "productivity",
+        "python",
+        "text-processing",
+        "windows"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-13T10:30:01Z",
+      "license": "MIT",
+      "size": 73
+    },
+    {
+      "name": "Movie-Recommendation",
+      "description": "CineMatch hybrid movie recommendation engine with scroll-driven Next.js cinema UI and FastAPI",
+      "url": "https://github.com/Hiak-Harsha/Movie-Recommendation",
+      "homepage": "https://movie-recommendation-delta-ten.vercel.app",
+      "language": "Python",
+      "topics": [
+        "docker",
+        "fastapi",
+        "machine-learning",
+        "nextjs",
+        "python",
+        "recommendation-system"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-13T10:29:59Z",
+      "license": "MIT",
+      "size": 8984
+    },
+    {
+      "name": "Sahaaya",
+      "description": "Kotlin Android mobile application for community assistance and support",
+      "url": "https://github.com/Hiak-Harsha/Sahaaya",
+      "homepage": "",
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "kotlin",
+        "mobile-app"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-13T10:29:56Z",
+      "license": "MIT",
+      "size": 19044
+    },
+    {
+      "name": "Table-Tennis-Academy",
+      "description": "Multi-role table tennis academy management and Zod-validated billing platform",
+      "url": "https://github.com/Hiak-Harsha/Table-Tennis-Academy",
+      "homepage": "https://table-tennis-academy.vercel.app",
+      "language": "TypeScript",
+      "topics": [
+        "academy-management",
+        "fullstack",
+        "typescript",
+        "zod"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-13T10:29:54Z",
+      "license": "MIT",
+      "size": 4946
+    },
+    {
+      "name": "Society-Vault",
+      "description": "Auditable financial and loan management platform (TypeScript, Prisma, Razorpay/Stripe)",
+      "url": "https://github.com/Hiak-Harsha/Society-Vault",
+      "homepage": "",
+      "language": "TypeScript",
+      "topics": [
+        "fintech",
+        "nextjs",
+        "payments",
+        "prisma",
+        "typescript"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-13T10:29:52Z",
+      "license": "MIT",
+      "size": 3341
+    },
+    {
+      "name": "kee-crochet-shop",
+      "description": "Full-stack e-commerce storefront for handmade crochet goods with Razorpay checkout (FastAPI, Next.js)",
+      "url": "https://github.com/Hiak-Harsha/kee-crochet-shop",
+      "homepage": "https://kee-crochet-shop.vercel.app",
+      "language": "Python",
+      "topics": [
+        "ecommerce",
+        "fastapi",
+        "nextjs",
+        "python",
+        "razorpay",
+        "typescript"
+      ],
+      "stars": 1,
+      "forks": 1,
+      "pushed_at": "2026-12-13T10:29:51Z",
+      "license": "MIT",
+      "size": 7386
+    },
+    {
+      "name": "BharatSR",
+      "description": "4x Sentinel-2 multi-spectral satellite image super-resolution pipeline (PyTorch, FastAPI, Next.js)",
+      "url": "https://github.com/Hiak-Harsha/BharatSR",
+      "homepage": "https://bharat-sr.vercel.app",
+      "language": "Python",
+      "topics": [
+        "fastapi",
+        "nextjs",
+        "pytorch",
+        "remote-sensing",
+        "sentinel-2",
+        "super-resolution"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-13T10:29:49Z",
+      "license": "MIT",
+      "size": 61901
+    },
+    {
+      "name": "Universal-Device-Manager",
+      "description": "UADA policy-controlled AI multi-device management platform for Windows, Linux, macOS, and Android",
+      "url": "https://github.com/Hiak-Harsha/Universal-Device-Manager",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "android",
+        "device-management",
+        "fastapi",
+        "python",
+        "react"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-13T10:29:47Z",
+      "license": "MIT",
+      "size": 151
+    },
+    {
+      "name": "Fake-News-Detector",
+      "description": "VERIDIAN evidence-based claim verification and fact-checking pipeline (FastAPI, Next.js)",
+      "url": "https://github.com/Hiak-Harsha/Fake-News-Detector",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "claim-verification",
+        "fact-checking",
+        "fastapi",
+        "nextjs",
+        "nlp",
+        "python"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-13T10:29:46Z",
+      "license": "MIT",
+      "size": 338
+    },
+    {
+      "name": "Sentinel-Flow-AI-Demo",
+      "description": "Real-time AI network intrusion and anomaly detection platform (FastAPI, React, Scikit-learn)",
+      "url": "https://github.com/Hiak-Harsha/Sentinel-Flow-AI-Demo",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "cybersecurity",
+        "docker",
+        "fastapi",
+        "intrusion-detection",
+        "machine-learning",
+        "react"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-13T10:29:43Z",
+      "license": "MIT",
+      "size": 861
+    }
+  ]
+}

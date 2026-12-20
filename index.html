@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lalam Harsha Sri Vardhan — Software &amp; AI Systems Portfolio</title>
+  <meta name="description" content="Personal engineering portfolio of Lalam Harsha Sri Vardhan (Hiak-Harsha) — flagship AI & quantitative systems, open-source PRs, live deployments, LeetCode stats, and downloadable PDF resume." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-track" aria-hidden="true">
+    <div class="scroll-bar" id="scrollBar"></div>
+  </div>
+
+  <main class="container" id="app">
+    <!-- Hero -->
+    <header class="hero reveal">
+      <div class="orb orb-a" aria-hidden="true"></div>
+      <div class="orb orb-b" aria-hidden="true"></div>
+
+      <div class="hero-grid">
+        <div class="hero-main">
+          <div class="eyebrow-row">
+            <span class="eyebrow">Engineering Portfolio</span>
+            <span class="pill-live"><span class="live-dot"></span> Auto-Synced Live</span>
+          </div>
+
+          <h1 id="heroName">Lalam Harsha Sri Vardhan</h1>
+          <p class="headline" id="heroHeadline">Building AI systems, quantitative engines, developer tools &amp; full-stack software.</p>
+          <p class="bio" id="heroBio"></p>
+
+          <div class="meta-row" id="heroMeta"></div>
+
+          <div class="cta-row">
+            <a class="btn btn-primary" href="resume.pdf" target="_blank" rel="noopener noreferrer">
+              View / Download Resume (PDF) ↗
+            </a>
+            <button class="btn btn-secondary" type="button" id="openResumeModal">
+              All Resume Versions (4)
+            </button>
+            <button class="btn btn-ghost" type="button" id="copyPortfolioLink">
+              Copy Site Link
+            </button>
+          </div>
+        </div>
+
+        <aside class="snapshot" aria-label="Live telemetry snapshot">
+          <div class="snapshot-head">
+            <span>Live Telemetry</span>
+            <span id="syncStamp" class="sync-stamp">Syncing…</span>
+          </div>
+          <div class="snapshot-grid">
+            <div class="snap-box">
+              <span class="snap-val" id="statContribs">0</span>
+              <span class="snap-lbl">Contributions (1y)</span>
+            </div>
+            <div class="snap-box">
+              <span class="snap-val snap-green" id="statPrs">0</span>
+              <span class="snap-lbl">External OSS PRs</span>
+            </div>
+            <div class="snap-box">
+              <span class="snap-val" id="statLeetcode">0</span>
+              <span class="snap-lbl">LeetCode Solved</span>
+            </div>
+            <div class="snap-box">
+              <span class="snap-val" id="statRepos">0</span>
+              <span class="snap-lbl">Public Repos</span>
+            </div>
+          </div>
+          <p class="snap-foot">
+            Refreshed automatically every 6 hours via GitHub Actions from GitHub &amp; LeetCode.
+          </p>
+        </aside>
+      </div>
+
+      <nav class="jump-bar" aria-label="Sections">
+        <span class="jump-lbl">Explore</span>
+        <a href="#flagship">Flagship Work</a>
+        <a href="#open-source">Open Source</a>
+        <a href="#live">Live Links</a>
+        <a href="#leetcode">LeetCode &amp; Hackathons</a>
+        <a href="#projects">All Repos</a>
+        <a href="#skills">Languages</a>
+      </nav>
+    </header>
+
+    <!-- Flagship Spotlight -->
+    <section id="flagship" class="section reveal">
+      <div class="sec-head">
+        <span class="kicker">Selected Flagship Work</span>
+        <h2>Featured Systems</h2>
+        <p class="sec-sub">Interactive schematics and live source links for the builds I stand behind most</p>
+      </div>
+      <div class="flagship-list" id="flagshipList"></div>
+    </section>
+
+    <!-- Open Source PRs -->
+    <section id="open-source" class="section reveal">
+      <div class="sec-head">
+        <span class="kicker">Upstream Contributions</span>
+        <h2>Open-Source Pull Requests</h2>
+        <p class="sec-sub">Merged and open fixes across scientific Python &amp; developer tooling</p>
+      </div>
+      <div class="oss-grid" id="ossGrid"></div>
+    </section>
+
+    <!-- Live Deployments -->
+    <section id="live" class="section reveal">
+      <div class="sec-head">
+        <span class="kicker">Shipped &amp; Accessible</span>
+        <h2>Live Links &amp; Deployments</h2>
+        <p class="sec-sub">Automatically collected from repository homepage URLs on GitHub</p>
+      </div>
+      <div class="live-grid" id="liveGrid"></div>
+    </section>
+
+    <!-- LeetCode, Hackathons & Academics -->
+    <section id="leetcode" class="section reveal">
+      <div class="sec-head">
+        <span class="kicker">Problem Solving, Competitions &amp; Education</span>
+        <h2>LeetCode, Hackathons &amp; Academics</h2>
+      </div>
+      <div id="leetcodeCardWrap"></div>
+      <div class="two-col" id="achievementsGrid"></div>
+    </section>
+
+    <!-- All Public Repos -->
+    <section id="projects" class="section reveal">
+      <div class="sec-head">
+        <span class="kicker">Workspace Directory</span>
+        <h2>All Public Repositories</h2>
+        <p class="sec-sub">Searchable catalog automatically updated whenever a new repo is pushed to GitHub</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="toolbar-top">
+          <input type="search" id="searchInput" class="search-input" placeholder="Search repos, descriptions, languages, or topics…" aria-label="Search repositories" />
+          <div class="view-toggle" role="group" aria-label="View layout">
+            <button type="button" class="toggle-btn active" data-view="grid">Grid</button>
+            <button type="button" class="toggle-btn" data-view="list">List</button>
+          </div>
+        </div>
+        <div class="filter-row" id="langFilters"></div>
+      </div>
+
+      <div class="repo-grid" id="repoGrid"></div>
+      <div class="center-wrap" id="showMoreWrap"></div>
+
+      <div class="archive-wrap" id="archiveWrap" hidden>
+        <button type="button" class="archive-btn" id="archiveToggle">
+          <span id="archiveLabel">In Progress &amp; Experiments</span>
+          <span id="archiveChevron">▼</span>
+        </button>
+        <div class="repo-grid" id="archiveGrid" hidden></div>
+      </div>
+    </section>
+
+    <!-- Languages & Stack Breadth -->
+    <section id="skills" class="section reveal">
+      <div class="sec-head">
+        <span class="kicker">Verified Repository Breadth</span>
+        <h2>Primary Languages</h2>
+        <p class="sec-sub">Counted strictly across your public owned repositories (config/template noise excluded)</p>
+      </div>
+      <div class="lang-grid" id="langGrid"></div>
+    </section>
+
+    <footer class="footer">
+      <div>
+        <strong>Lalam Harsha Sri Vardhan</strong> · Visakhapatnam, India
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Hiak-Harsha" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/harsha-sri-vardhan-lalam-9705a52a0" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://leetcode.com/u/HIAK_HARSHA/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+        <a href="mailto:harshasrivardhan.lalam@gmail.com">Email</a>
+        <a href="resume.pdf" target="_blank" rel="noopener noreferrer">Resume PDF</a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Resume Picker Modal -->
+  <div class="modal-backdrop" id="resumeModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+      <div class="modal-head">
+        <h3 id="resumeModalTitle">Download Tailored Resume (PDF)</h3>
+        <button type="button" class="icon-close" id="closeResumeModal" aria-label="Close">✕</button>
+      </div>
+      <p class="modal-sub">Updated December 2026 — pick the role-tailored version you need:</p>
+      <div class="resume-list">
+        <a class="resume-item" href="resumes/resume-fullstack-aiml.pdf" target="_blank" rel="noopener noreferrer">
+          <div>
+            <strong>Full-Stack &amp; AI/ML Engineer</strong>
+            <span>Default portfolio resume · End-to-end systems</span>
+          </div>
+          <span>PDF ↗</span>
+        </a>
+        <a class="resume-item" href="resumes/resume-sde.pdf" target="_blank" rel="noopener noreferrer">
+          <div>
+            <strong>Software Development Engineer (SDE)</strong>
+            <span>Backend, architecture, testing &amp; DSA focus</span>
+          </div>
+          <span>PDF ↗</span>
+        </a>
+        <a class="resume-item" href="resumes/resume-aiml.pdf" target="_blank" rel="noopener noreferrer">
+          <div>
+            <strong>AI / Machine Learning Engineer</strong>
+            <span>Modeling, pipelines, evaluation &amp; research</span>
+          </div>
+          <span>PDF ↗</span>
+        </a>
+        <a class="resume-item" href="resumes/resume-quant.pdf" target="_blank" rel="noopener noreferrer">
+          <div>
+            <strong>Quantitative Developer / Researcher</strong>
+            <span>Walk-forward backtesting, statistics &amp; Python</span>
+          </div>
+          <span>PDF ↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
