@@ -10,7 +10,7 @@ const SCHEMATICS = {
       </defs>
       <path d="M12 102 H308 M12 70 H308 M12 38 H308" stroke="#E4E0D8" stroke-width="1" stroke-dasharray="4 4"/>
       <path d="M16 94 L62 82 L106 86 L152 60 L196 54 L242 32 L302 20 L302 110 L16 110 Z" fill="url(#qFill)"/>
-      <path d="M16 94 L62 82 L106 86 L152 60 L196 54 L242 32 L302 20" fill="none" stroke="#2F4F4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path class="quant-line" d="M16 94 L62 82 L106 86 L152 60 L196 54 L242 32 L302 20" fill="none" stroke="#2F4F4F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="62" cy="82" r="4.5" fill="#fff" stroke="#2F4F4F" stroke-width="2.2"/>
       <circle cx="152" cy="60" r="4.5" fill="#fff" stroke="#2F4F4F" stroke-width="2.2"/>
       <circle cx="302" cy="20" r="5" fill="#15803D"/>
@@ -79,18 +79,49 @@ function setupScrollAndReveal() {
   window.addEventListener("scroll", updateBar, { passive: true });
   updateBar();
 
+  const triggerSectionAnimations = (el) => {
+    el.querySelectorAll(".bar-fill[data-target-width]").forEach((bar) => {
+      requestAnimationFrame(() => {
+        bar.style.width = bar.dataset.targetWidth;
+      });
+    });
+    el.querySelectorAll(".donut-seg[data-target-dash]").forEach((seg) => {
+      requestAnimationFrame(() => {
+        seg.setAttribute("stroke-dasharray", seg.dataset.targetDash);
+      });
+    });
+  };
+
   const observer = new IntersectionObserver(
     (entries) => {
       entries.forEach((e) => {
         if (e.isIntersecting) {
           e.target.classList.add("in-view");
+          triggerSectionAnimations(e.target);
           observer.unobserve(e.target);
         }
       });
     },
-    { threshold: 0.08 }
+    { threshold: 0.05 }
   );
   document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+
+  // Ensure hero & already-visible sections animate immediately
+  requestAnimationFrame(() => {
+    document.querySelectorAll(".reveal").forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < window.innerHeight * 0.98) {
+        el.classList.add("in-view");
+        triggerSectionAnimations(el);
+      }
+    });
+  });
+
+  window.__triggerPortfolioAnimations = () => {
+    document.querySelectorAll(".reveal").forEach((el) => {
+      if (el.classList.contains("in-view")) triggerSectionAnimations(el);
+    });
+  };
 }
 
 function renderFlagships(data) {
@@ -152,7 +183,7 @@ function renderOSS(prs) {
   const wrap = document.getElementById("ossGrid");
   wrap.innerHTML = prs
     .map(
-      (pr) => `<a class="oss-card" href="${esc(pr.url)}" target="_blank" rel="noopener noreferrer">
+      (pr, idx) => `<a class="oss-card stagger-item" style="animation-delay:${Math.min(idx * 55, 380)}ms" href="${esc(pr.url)}" target="_blank" rel="noopener noreferrer">
         <div class="oss-top">
           <span class="oss-repo">${esc(pr.repo)} #${pr.number}</span>
           <span class="${pr.status === "merged" ? "status-merged" : "status-open"}">${esc(pr.status)}</span>
@@ -193,7 +224,7 @@ function renderLeetCode(lc) {
   const circles = segs
     .map((s) => {
       const len = (s.val / total) * c;
-      const html = `<circle cx="66" cy="66" r="${r}" fill="none" stroke="${s.color}" stroke-width="12" stroke-dasharray="${len} ${c}" stroke-dashoffset="${-offset}" />`;
+      const html = `<circle class="donut-seg" cx="66" cy="66" r="${r}" fill="none" stroke="${s.color}" stroke-width="12" stroke-dasharray="0 ${c}" data-target-dash="${len} ${c}" stroke-dashoffset="${-offset}" />`;
       offset += len;
       return html;
     })
@@ -222,7 +253,7 @@ function renderLeetCode(lc) {
               const pct = Math.round((s.val / total) * 100);
               return `<div class="lc-stat">
                 <div class="lc-stat-head"><span style="color:${s.color}">${s.key}</span><span>${s.val}</span></div>
-                <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${s.color}"></div></div>
+                <div class="bar-track"><div class="bar-fill" style="width:0%;background:${s.color}" data-target-width="${pct}%"></div></div>
               </div>`;
             })
             .join("")}
@@ -377,7 +408,7 @@ function renderLanguages(langs) {
       const pct = Math.max(10, Math.round((l.repos / max) * 100));
       return `<div class="lang-card">
         <div class="lang-top"><span>${esc(l.name)}</span><span class="lang-count">${l.repos} repo${l.repos !== 1 ? "s" : ""}</span></div>
-        <div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:var(--accent)"></div></div>
+        <div class="bar-track"><div class="bar-fill" style="width:0%;background:var(--accent)" data-target-width="${pct}%"></div></div>
       </div>`;
     })
     .join("");
@@ -439,6 +470,9 @@ async function init() {
   renderAchievements(data);
   renderDirectory(data);
   renderLanguages(data.languages || []);
+  if (typeof window.__triggerPortfolioAnimations === "function") {
+    requestAnimationFrame(() => setTimeout(window.__triggerPortfolioAnimations, 80));
+  }
 }
 
 init().catch((err) => {

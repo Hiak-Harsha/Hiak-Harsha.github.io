@@ -48,11 +48,34 @@ body {
   gap: 64px;
 }
 
-/* Reveal animation */
-.reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.55s var(--ease), transform 0.55s var(--ease); }
+/* Hero & Section Reveal animations */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
+}
 .reveal.in-view { opacity: 1; transform: translateY(0); }
 
-/* Hero */
+@keyframes heroEnter {
+  from { opacity: 0; transform: translateY(18px) scale(0.99); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes cardRise {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes drawPath {
+  from { stroke-dashoffset: 420; }
+  to   { stroke-dashoffset: 0; }
+}
+
+@keyframes shimmerSweep {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
 .hero {
   position: relative;
   padding: 48px 44px 30px;
@@ -69,6 +92,37 @@ body {
   display: flex;
   flex-direction: column;
   gap: 28px;
+  animation: heroEnter 0.7s var(--ease) both;
+}
+
+.stagger-item {
+  opacity: 0;
+  animation: cardRise 0.55s var(--ease) forwards;
+}
+
+.quant-line {
+  stroke-dasharray: 420;
+  stroke-dashoffset: 420;
+}
+.in-view .quant-line {
+  animation: drawPath 1.35s var(--ease) 0.15s forwards;
+}
+
+.donut-seg {
+  transition: stroke-dashoffset 1.05s var(--ease), stroke-dasharray 1.05s var(--ease);
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: inherit;
+  width: 0;
+  transition: width 0.95s var(--ease);
+}
+
+.pill-live-shimmer {
+  background: linear-gradient(90deg, var(--green-soft) 0%, rgba(21,128,61,0.18) 50%, var(--green-soft) 100%);
+  background-size: 200% 100%;
+  animation: shimmerSweep 3.8s ease-in-out infinite;
 }
 
 .orb { position: absolute; border-radius: 999px; pointer-events: none; z-index: -1; }
@@ -267,7 +321,6 @@ h2 { font-family: var(--font-display); font-size: 2rem; font-weight: 600; letter
 .lc-stat { padding: 10px 12px; border-radius: 10px; background: var(--elevated); border: 1px solid var(--border-soft); display: flex; flex-direction: column; gap: 6px; }
 .lc-stat-head { display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 700; }
 .bar-track { height: 5px; border-radius: 999px; background: var(--hover); overflow: hidden; }
-.bar-fill { height: 100%; border-radius: inherit; transition: width 0.9s var(--ease); }
 .lc-meta { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.8rem; color: var(--ink-2); align-items: center; }
 
 /* Two col cards */
