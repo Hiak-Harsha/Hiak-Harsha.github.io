@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:17:16Z",
+  "updated_at": "2026-12-22T22:40:16Z",
   "profile": {
     "name": "Lalam Harsha Sri Vardhan",
     "handle": "Hiak-Harsha",
@@ -9,7 +9,7 @@
     "email": "harshasrivardhan.lalam@gmail.com",
     "github": "https://github.com/Hiak-Harsha",
     "linkedin": "https://www.linkedin.com/in/harsha-sri-vardhan-lalam-9705a52a0",
-    "contributions_1y": 1009,
+    "contributions_1y": 1011,
     "total_stars": 10
   },
   "flagships": [
@@ -150,6 +150,46 @@
     }
   ],
   "repos": [
+    {
+      "name": "kee-crochet-shop",
+      "description": "Full-stack e-commerce storefront for handmade crochet goods with Razorpay checkout (FastAPI, Next.js)",
+      "url": "https://github.com/Hiak-Harsha/kee-crochet-shop",
+      "homepage": "https://kee-crochet-shop.vercel.app",
+      "language": "Python",
+      "topics": [
+        "ecommerce",
+        "fastapi",
+        "nextjs",
+        "python",
+        "razorpay",
+        "typescript"
+      ],
+      "stars": 1,
+      "forks": 1,
+      "pushed_at": "2026-12-22T19:39:11Z",
+      "license": "MIT",
+      "size": 14082
+    },
+    {
+      "name": "Formpulse-AI",
+      "description": "Evidence-based gym form coach, MediaPipe pose analyzer, and double-progression PWA",
+      "url": "https://github.com/Hiak-Harsha/Formpulse-AI",
+      "homepage": "",
+      "language": "TypeScript",
+      "topics": [
+        "fitness",
+        "mediapipe",
+        "pwa",
+        "react",
+        "typescript",
+        "vite"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-22T16:51:55Z",
+      "license": "MIT",
+      "size": 3931
+    },
     {
       "name": "Career-Graph",
       "description": "Evidence-backed career identity, skill graph, and resume intelligence platform (FastAPI, Next.js)",
@@ -348,26 +388,6 @@
       "pushed_at": "2026-12-18T16:10:12Z",
       "license": "MIT",
       "size": 459
-    },
-    {
-      "name": "Formpulse-AI",
-      "description": "Evidence-based gym form coach, MediaPipe pose analyzer, and double-progression PWA",
-      "url": "https://github.com/Hiak-Harsha/Formpulse-AI",
-      "homepage": "",
-      "language": "TypeScript",
-      "topics": [
-        "fitness",
-        "mediapipe",
-        "pwa",
-        "react",
-        "typescript",
-        "vite"
-      ],
-      "stars": 0,
-      "forks": 0,
-      "pushed_at": "2026-12-14T18:05:38Z",
-      "license": "MIT",
-      "size": 3559
     },
     {
       "name": "Project-Graph",
@@ -666,26 +686,6 @@
       "pushed_at": "2026-12-13T10:29:52Z",
       "license": "MIT",
       "size": 3341
-    },
-    {
-      "name": "kee-crochet-shop",
-      "description": "Full-stack e-commerce storefront for handmade crochet goods with Razorpay checkout (FastAPI, Next.js)",
-      "url": "https://github.com/Hiak-Harsha/kee-crochet-shop",
-      "homepage": "https://kee-crochet-shop.vercel.app",
-      "language": "Python",
-      "topics": [
-        "ecommerce",
-        "fastapi",
-        "nextjs",
-        "python",
-        "razorpay",
-        "typescript"
-      ],
-      "stars": 1,
-      "forks": 1,
-      "pushed_at": "2026-12-13T10:29:51Z",
-      "license": "MIT",
-      "size": 7386
     },
     {
       "name": "BharatSR",
