@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T12:54:28Z",
+  "updated_at": "2026-12-25T22:21:43Z",
   "profile": {
     "name": "Lalam Harsha Sri Vardhan",
     "handle": "Hiak-Harsha",
@@ -9,7 +9,7 @@
     "email": "harshasrivardhan.lalam@gmail.com",
     "github": "https://github.com/Hiak-Harsha",
     "linkedin": "https://www.linkedin.com/in/harsha-sri-vardhan-lalam-9705a52a0",
-    "contributions_1y": 1025,
+    "contributions_1y": 1033,
     "total_stars": 10
   },
   "flagships": [
@@ -64,7 +64,7 @@
   "languages": [
     {
       "name": "Python",
-      "repos": 21
+      "repos": 22
     },
     {
       "name": "TypeScript",
@@ -151,6 +151,39 @@
   ],
   "repos": [
     {
+      "name": "Quant-Alpha-Engine",
+      "description": "Multi-horizon quantitative market analysis, purged walk-forward backtesting, and portfolio engine",
+      "url": "https://github.com/Hiak-Harsha/Quant-Alpha-Engine",
+      "homepage": "",
+      "language": "Python",
+      "topics": [
+        "backtesting",
+        "fastapi",
+        "machine-learning",
+        "python",
+        "quantitative-finance",
+        "react"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "pushed_at": "2026-12-25T20:01:19Z",
+      "license": "MIT",
+      "size": 3295
+    },
+    {
+      "name": "proxybench",
+      "description": "A safe local-first workbench where AI plans computer work and deterministic workers execute and verify every result.",
+      "url": "https://github.com/Hiak-Harsha/proxybench",
+      "homepage": "",
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-25T19:04:07Z",
+      "license": "MIT",
+      "size": 941
+    },
+    {
       "name": "gsoc-navigator-os",
       "description": "GSoC Navigator OS - An Intelligent Open-Source & GSoC Preparation Platform",
       "url": "https://github.com/Hiak-Harsha/gsoc-navigator-os",
@@ -229,26 +262,6 @@
       "pushed_at": "2026-12-20T19:18:52Z",
       "license": "MIT",
       "size": 1271
-    },
-    {
-      "name": "Quant-Alpha-Engine",
-      "description": "Multi-horizon quantitative market analysis, purged walk-forward backtesting, and portfolio engine",
-      "url": "https://github.com/Hiak-Harsha/Quant-Alpha-Engine",
-      "homepage": "",
-      "language": "Python",
-      "topics": [
-        "backtesting",
-        "fastapi",
-        "machine-learning",
-        "python",
-        "quantitative-finance",
-        "react"
-      ],
-      "stars": 1,
-      "forks": 0,
-      "pushed_at": "2026-12-20T16:43:01Z",
-      "license": "MIT",
-      "size": 3251
     },
     {
       "name": "GeoCell-Engine",
