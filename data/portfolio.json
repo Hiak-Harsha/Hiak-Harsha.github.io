@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:28:14Z",
+  "updated_at": "2026-12-27T21:45:25Z",
   "profile": {
     "name": "Lalam Harsha Sri Vardhan",
     "handle": "Hiak-Harsha",
@@ -9,7 +9,7 @@
     "email": "harshasrivardhan.lalam@gmail.com",
     "github": "https://github.com/Hiak-Harsha",
     "linkedin": "https://www.linkedin.com/in/harsha-sri-vardhan-lalam-9705a52a0",
-    "contributions_1y": 1041,
+    "contributions_1y": 1042,
     "total_stars": 10
   },
   "flagships": [
@@ -151,6 +151,26 @@
   ],
   "repos": [
     {
+      "name": "kee-crochet-shop",
+      "description": "Full-stack e-commerce storefront for handmade crochet goods with Razorpay checkout (FastAPI, Next.js)",
+      "url": "https://github.com/Hiak-Harsha/kee-crochet-shop",
+      "homepage": "https://kee-crochet-shop.vercel.app",
+      "language": "Python",
+      "topics": [
+        "ecommerce",
+        "fastapi",
+        "nextjs",
+        "python",
+        "razorpay",
+        "typescript"
+      ],
+      "stars": 1,
+      "forks": 1,
+      "pushed_at": "2026-12-27T16:50:44Z",
+      "license": "MIT",
+      "size": 14106
+    },
+    {
       "name": "Quant-Alpha-Engine",
       "description": "Multi-horizon quantitative market analysis, purged walk-forward backtesting, and portfolio engine",
       "url": "https://github.com/Hiak-Harsha/Quant-Alpha-Engine",
@@ -202,26 +222,6 @@
       "pushed_at": "2026-12-25T10:34:38Z",
       "license": "MIT",
       "size": 463
-    },
-    {
-      "name": "kee-crochet-shop",
-      "description": "Full-stack e-commerce storefront for handmade crochet goods with Razorpay checkout (FastAPI, Next.js)",
-      "url": "https://github.com/Hiak-Harsha/kee-crochet-shop",
-      "homepage": "https://kee-crochet-shop.vercel.app",
-      "language": "Python",
-      "topics": [
-        "ecommerce",
-        "fastapi",
-        "nextjs",
-        "python",
-        "razorpay",
-        "typescript"
-      ],
-      "stars": 1,
-      "forks": 1,
-      "pushed_at": "2026-12-22T19:39:11Z",
-      "license": "MIT",
-      "size": 14082
     },
     {
       "name": "Formpulse-AI",
